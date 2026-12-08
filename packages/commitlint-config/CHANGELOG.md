@@ -1,5 +1,11 @@
 # @thetigeregg/commitlint-config
 
+## 2.0.4
+
+### Patch Changes
+
+- 4e49f3e: Bump `@commitlint/config-conventional` to `^21.3.0`.
+
 ## 2.0.3
 
 ### Patch Changes
