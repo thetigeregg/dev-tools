@@ -2,7 +2,7 @@
 
 Shared development tooling for thetigeregg projects.
 
-This repository is a private monorepo for publishable internal packages. It centralizes reusable developer infrastructure so consumer repos can stay thin and project-specific.
+This repository is a monorepo of shared tooling for my personal projects, published to npm as individual packages. It centralizes reusable developer infrastructure so consumer repos can stay thin and project-specific.
 
 ## Packages
 
@@ -42,7 +42,7 @@ export default {
 
 `editor.command` must be a single executable name or path. Put flags in `editor.args`, not inline in `editor.command`.
 
-Install the shared packages from your private registry:
+Install the shared packages from npm:
 
 ```sh
 npm install -D @thetigeregg/dev-cli @thetigeregg/prettier-config @thetigeregg/commitlint-config @thetigeregg/lint-staged-config @thetigeregg/ncu-config husky lint-staged @commitlint/cli prettier npm-check-updates
