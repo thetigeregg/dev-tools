@@ -20,16 +20,16 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@commitlint/cli": "^21.2.4",
+    "@changesets/cli": "^3.1.0",
+    "@commitlint/cli": "^21.3.0",
     "@thetigeregg/commitlint-config": "workspace:*",
     "@thetigeregg/dev-cli": "workspace:*",
     "@thetigeregg/lint-staged-config": "workspace:*",
     "@thetigeregg/ncu-config": "workspace:*",
     "@thetigeregg/prettier-config": "workspace:*",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.7.0",
     "npm-check-updates": "^23.1.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
